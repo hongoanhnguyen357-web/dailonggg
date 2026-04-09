@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kẹo Đại Long</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    background:#fff3f8;
+    margin:0;
+}
+
+/* HEADER */
+header{
+    background:#ff9ecb;
+    padding:20px;
+    position:relative;
+    text-align:center;
+    color:white;
+}
+
+.logo{
+    position:absolute;
+    right:20px;
+    top:10px;
+    width:120px;
+    height:80px;
+    border:3px dashed white;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#ffd6ea;
+    font-weight:bold;
+}
+
+/* TITLE */
+h1{
+    margin:0;
+}
+
+/* PRODUCT GRID */
+.products{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    padding:30px;
+}
+
+.product{
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    text-align:center;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+
+.image-box{
+    width:100%;
+    height:180px;
+    border:3px dashed #ff9ecb;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    margin-bottom:10px;
+    background:#fff7fb;
+}
+
+/* VIDEO */
+.video-section{
+    text-align:center;
+    padding:30px;
+}
+
+.video-box{
+    width:80%;
+    height:300px;
+    margin:auto;
+    border:4px dashed #ff9ecb;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    background:#fff7fb;
+}
+
+/* FOOTER */
+footer{
+    background:#ff9ecb;
+    color:white;
+    text-align:center;
+    padding:20px;
+    margin-top:30px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HEADER -->
+<header>
+    <h1>🍬 Kẹo Đại Long 🍬</h1>
+    <p>Thế giới bánh kẹo dành cho các bạn nhỏ</p>
+
+    <!-- CHỖ LOGO -->
+    <div class="logo">
+       <img src="logo.png" width="100%" height="100%">
+    </div>
+</header>
+
+
+<!-- SẢN PHẨM -->
+<section class="products">
+
+    <div class="product">
+        <div class="image-box"><img src="keo1.jpg" width="100%" height="100%"></div>
+        <p>Giá: 50.000 VNĐ</p>
+    </div>
+
+    <div class="product">
+        <div class="image-box"><img src="keo2.jpg" width="100%" height="100%"></div>
+        <p>Giá: 44.000 VNĐ</p>
+    </div>
+
+    <div class="product">
+        <div class="image-box"><img src="keo3.jpg" width="100%" height="100%"></div>
+        <p>Giá: 44.000 VNĐ</p>
+    </div>
+
+    <div class="product">
+        <div class="image-box"><img src="keo4.jpg" width="100%" height="100%"></div>
+        <p>Giá: 45.000 VNĐ</p>
+    </div>
+
+    <div class="product">
+        <div class="image-box"><img src="keo5.jpg" width="100%" height="100%"></div>
+        <p>Giá: 45.000 VNĐ</p>
+    </div>
+
+    <div class="product">
+        <div class="image-box"><img src="keo6.jpg" width="100%" height="100%"></div>
+        <p>Giá: 35.000 VNĐ</p>
+    </div>
+
+</section>
+
+
+<!-- VIDEO -->
+<section class="video-section">
+    <h2>🎥 Video giới thiệu</h2>
+
+    <div style="max-width:400px;margin:auto;">
+  <iframe width="100%" height="600"
+    src="https://www.youtube.com/embed/EN54yKrbD1Y"
+    title="Video Đại Long"
+    frameborder="0"
+    allowfullscreen>
+  </iframe>
+</div>
+</video>
+    </div>
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <h3>360 giải phóng, phường Trường Thi, Ninh Bình</h3>
+    <p>SĐT : 0183618360</p>
+</footer>
+
+</body>
+</html>
